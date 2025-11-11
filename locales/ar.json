@@ -1,0 +1,416 @@
+{
+  "common": {
+    "welcome": "مرحباً",
+    "login": "تسجيل الدخول",
+    "register": "تسجيل",
+    "username": "اسم المستخدم",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "submit": "إرسال",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "loading": "جارٍ التحميل...",
+    "error": "خطأ",
+    "success": "نجح",
+    "ok": "تمام",
+    "confirm": "تأكيد",
+    "upgrade": "ترقية"
+  },
+  "dialogs": {
+    "successfullInvestment": {
+      "title": "تم الاستثمار بنجاح",
+      "description": "تم الاستثمار بنجاح."
+    },
+    "failedInvestment": {
+      "title": "فشل الاستثمار!",
+      "description": "فشل الاستثمار. يرجى المحاولة مرة أخرى."
+    },
+    "confirmInvestment": {
+      "title": "تأكيد الاستثمار",
+      "description": "هل أنت متأكد من رغبتك في الاستثمار في هذه الفرصة؟"
+    }
+  },
+  "alerts": {
+    "copyToClipboard": {
+      "title": "تم النسخ إلى الحافظة بنجاح"
+    }
+  },
+  "banners": {
+    "upgradeToQualifiedInvestor": {
+      "title": "كن مستثمر مؤهل",
+      "description": "كما مستثمر مؤهل، يمكنك الاستثمار في فرصة واحدة مع أكثر من 200,000 ر.س."
+    },
+    "investAppFund": {
+      "title": "صندوق تطبيق الاستثمار المؤهل للأسهم النقية، متوافق مع المعايير الشرعية",
+      "description": "صندوق تطبيق الاستثمار المؤهل للأسهم النقية، متوافق مع المعايير الشرعية",
+      "startInvesting": "ابدأ الاستثمار"
+    },
+    "dhebaan": {
+      "description": "عميل ذكاء اصطناعي يتتبع السوق، يحلل، يوجه استثمارك",
+      "talkToDhebaan": "تواصل مع ذيبان"
+    }
+  },
+  "mockData": {
+    "24Months": "24 شهر",
+    "openFund": "صندوق مفتوح",
+    "closedFund": "صندوق مغلق",
+    "alarabiShariaaFund": "صندوق تطبيق الاستثمار الشرعي",
+    "alarabiShariaaClosedFundForPureStocks": "صندوق تطبيق الاستثمار الشرعي المغلق للأسهم النقدية",
+    "fundDetails": {
+      "type": "نوع الصندوق",
+      "description": "صندوق استثمار عقاري مغلق متوافق مع المعايير الشرعية.",
+      "name": "اسم الصندوق",
+      "target": "هدف الصندوق",
+      "targetDescription": "الهدف الرئيسي هو الاستحواذ على قطعة أرض خام في شرق الرياض على طريق خريص لغرض تطوير البنية التحتية للأرض ومنشآتها.تقسيمها وبيعها كأراضي مطورة (سكنية وتجارية).",
+      "size": "حجم الصندوق",
+      "sizeDescription": "965 مليون ريال سعودي.",
+      "duration": "مدة الصندوق",
+      "durationDescription": "(سنوات) 2.+1",
+      "location": "مكان الأصل",
+      "locationDescription": "الرياض, المملكة العربية السعودية.",
+      "developer": "المطور",
+      "developerDescription": "تطبيق الاستثمار.",
+      "platformFees": "رسوم المنصة",
+      "platformFeesDescription": "2.00%",
+      "termsAndConditions": "الشروط والأحكام"
+    },
+    "myProfileData": {
+      "address": "الرياض, شارع الملك عبدالله",
+      "nationality": "السعودية",
+      "title": "بياناتي الشخصية",
+      "idNumber": "رقم الهوية",
+      "phone": "رقم الهاتف",
+      "email": "البريد الإلكتروني"
+    }
+  },
+  "onboarding": {
+    "stage1": {
+      "title": "أبدأ الآن!",
+      "description": "استكشف الخيارات المتاحة، وابدأ في بناء\n مستقبلك الاستثماري."
+    },
+    "stage2": {
+      "title": "وجهة موحدة",
+      "description": "تابع جميع استثماراتك لحظيًا، في مكان واحد و تحكّم بمحفظتك بكل سهولة واحترافية."
+    },
+    "stage3": {
+      "title": "مرخص من قبل CMA، ومتوافق مع الشريعة الإسلامية",
+      "description": "نحن ملتزمون بتقديم منتجات شرعية متوافقة مع الشريعة الإسلامية، والتي تتم مراجعتها دورياً من قبل لجنة شريعة مستقلة."
+    },
+    "title1": "استثمر بشكل تلقائي",
+    "description1": "نقّي ثروتك بسهولة مع الاستثمار الآلي.\nحدد تفضيلاتك مرة واحدة، وشاهد استثماراتك تنمو.",
+    "title2": "عزز استثماراتك",
+    "description2": "اختر طريقة الإيداع المناسبة لك، نقدم لك عدة\nخيارات منها آبل باي، والحوالات البنكية، وبطاقات\nالائتمان، والاستقطاع الشهري، لبدء الاستثمار",
+    "startNow": "ابدأ الآن!",
+    "iamNewtoInvestApp": "أنا جديد في تطبيق الاستثمار",
+    "alreadyHaveAccount": "لديك حساب بالفعل؟"
+  },
+  "auth": {
+    "username": "اسم المستخدم",
+    "login": "تسجيل الدخول",
+    "loginDescription": "أدخل بياناتك للدخول إلى حسابك.",
+    "register": "إنشاء حساب",
+    "registerDescription": "إنشاء حساب للبدء.",
+    "signIn": "تسجيل الدخول",
+    "signInDescription": "أدخل بياناتك للدخول إلى حسابك.",
+    "signUp": "إنشاء حساب",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "or": "أو",
+    "registerAsCompany": "التسجيل كشركة",
+    "loginAsGuest": "الدخول كزائر",
+    "createAccount": "إنشاء حساب",
+    "alreadyHaveAccount": "لديك حساب بالفعل؟",
+    "dontHaveAccount": "ليس لديك حساب؟",
+    "emailPlaceholder": "أدخل بريدك الإلكتروني",
+    "usernamePlaceholder": "أدخل اسم المستخدم",
+    "passwordPlaceholder": "أدخل كلمة المرور",
+    "firstNamePlaceholder": "أدخل اسمك الأول",
+    "lastNamePlaceholder": "أدخل اسم العائلة",
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "next": "التالي",
+    "previous": "السابق",
+    "version": "الإصدار: 1.0.0",
+    "termsOfService": "الشروط والأحكام",
+    "privacyPolicy": "سياسة الخصوصية",
+    "licenseNumber": "رقم الترخيص",
+    "forCompanies": "للشركات",
+    "forIndividuals": "للأفراد",
+    "iAgreeTo": "أوافق على",
+    "termsAndConditions": "الشروط والأحكام",
+    "and": "و",
+    "validation": {
+      "emailRequired": "يرجى إدخال بريد إلكتروني",
+      "usernameRequired": "يرجى إدخال اسم المستخدم",
+      "passwordRequired": "يرجى إدخال كلمة المرور",
+      "firstNameRequired": "يرجى إدخال الاسم الأول",
+      "lastNameRequired": "يرجى إدخال الاسم الأخير",
+      "email": "يرجى إدخال بريد إلكتروني صالح",
+      "username": "يجب أن يكون اسم المستخدم على الأقل 3 أحرف",
+      "password": "يجب أن يكون كلمة المرور على الأقل 8 أحرف",
+      "firstName": "يرجى إدخال الاسم الأول",
+      "lastName": "يرجى إدخال الاسم الأخير"
+    }
+  },
+  "navigation": {
+    "investment": "الاستثمار",
+    "wallet": "المحفظة",
+    "reports": "التقارير",
+    "profile": "الملف الشخصي",
+    "settings": "الإعدادات",
+    "investments": "الاستثمارات"
+  },
+  "investment": {
+    "card": {
+      "title": "الفرص الاستثمارية",
+      "description": "وصف الاستثمار",
+      "welcome": "يا هلا, {{name}}",
+      "fundName": "صندوق تطبيق الاستثمار الحصري",
+      "city": "الرياض",
+      "country": "المملكة العربية السعودية",
+      "price": "السعر",
+      "status": "الحالة",
+      "action": "الإجراء",
+      "cardInfo": {
+        "fundPeriod": "مدة الصندوق",
+        "months": "شهر",
+        "unitPrice": "سعر الوحدة",
+        "unitCount": "عدد الوحدات",
+        "unitsRemaining": "الوحدات المتبقية",
+        "unit": "وحدة",
+        "expectedReturn": "العائد المتوقع",
+        "minimumToInvest": "الحد الأدنى للاستثمار",
+        "fundDetails": "تفاصيل الفرصة",
+        "distributionPolicy": "سياسة التوزيع",
+        "type": "نوع الصندوق",
+        "open": "صندوق مفتوح",
+        "closed": "صندوق مغلق",
+        "riyal": "ر.س",
+        "completed": "مكتمل",
+        "successfullyClosed": "أغلقت بنجاح"
+      },
+      "cardBadges": {
+        "completed": "مكتمل",
+        "successfullyClosed": "أغلقت بنجاح",
+        "available": "متاح للاستثمار",
+        "active": "نشط",
+        "closed": "مغلق"
+      },
+      "refresh": "تحديث"
+    },
+    "fundDetails": {
+      "obtainedAmount": "المبلغ المحصل",
+      "completed": "أغلقت بنجاح",
+      "invest": "استثمر!",
+      "tabs": {
+        "details": "التفاصيل",
+        "about": "عن الفرصة",
+        "attachments": "المرفقات",
+        "members": "الأعضاء"
+      },
+      "calculator": {
+        "title": "حاسبة الاستثمار",
+        "description": "العائد المتوقع على الاستثمار في الصندوق",
+        "amount": "مبلغ الاستثمار",
+        "expectedReturn": "العائد المتوقع",
+        "duration": "المدة",
+        "totalAmount": "المبلغ الإجمالي",
+        "units": "الوحدات",
+        "investedAmount": "مبلغ الاستثمار",
+        "netProfit": "صافي الربح",
+        "maximumUnitsExceeded": "تجاوزت الوحدات المتاحة",
+        "maximumUnitsExceededDescription": "الوحدات المتاحة: {{units}}"
+      },
+      "details": {
+        "openOnMaps": "فتح في الخرائط"
+      },
+      "attachments": {
+        "show": "عرض الملف"
+      },
+      "members": {
+        "independentMember": "عضو مستقل"
+      },
+      "notAuthenticated": {
+        "title": "للاطلاع على معلومات أكثر, يرجى تسجيل الدخول"
+      }
+    }
+  },
+  "userWallet": {
+    "title": "المحفظة",
+    "description": "المحفظة هي واجهتك للاستثمار. هنا يمكنك إدارة الأموال، عرض المعاملات، وإجراء الدفعات الآمنة.",
+    "balance": "رصيد المحفظة",
+    "transactions": "المعاملات",
+    "topUp": "إيداع",
+    "cashOut": "سحب",
+    "transfer": "تحويل",
+    "mainWallet": "المحفظة الرئيسية",
+    "myAccount": "حسابي البنكي",
+    "latestTransactions": "آخر المعاملات",
+    "thisMonth": "هذا الشهر",
+    "viewAll": "عرض الكل",
+    "investments": "الاستثمارات",
+    "bankAccount": {
+      "title": "حسابي البنكي",
+      "bankName": "البنك العربي الوطني",
+      "partnerBank": "البنك الشريك",
+      "accountName": "اسم الحساب",
+      "ibanNumber": "رقم الأيبان",
+      "accountNumber": "رقم الحساب",
+      "swiftCode": "رمز Swift"
+    },
+    "tabs": {
+      "all": "الكل",
+      "investments": "الاستثمارات",
+      "topUp": "إيداع",
+      "withdrawals": "سحب"
+    },
+    "topup": {
+      "title": "إيداع عبر",
+      "bankTransfer": "التحويل البنكي",
+      "bankTransferDescription": "إيداع بواسطة الحساب البنكي",
+      "withCard": "بطاقة الدفع",
+      "withCardDescription": "إيداع سريع بواسطة بطاقة الائتمان",
+      "applePay": "آبل باي",
+      "applePayDescription": "آمن، سريع وسهل",
+      "bestChoice": "أفضل خيار",
+      "bestChoiceDescription": "الأفضل"
+    },
+    "transactionItem": {
+      "TopUp": "إيداع",
+      "Investment": "استثمار",
+      "CashOut": "سحب",
+      "transactionId": "رقم المعاملة",
+      "transactionDescription": "الوصف",
+      "transactionDetail": "استثمار جديد بمبلغ {{amount}} , بعدد الوحدات {{units}}, بعائد متوقع {{expectedReturn}}%",
+      "transactionDate": "التاريخ",
+      "totalAmount": "المبلغ  ",
+      "transactionStatus": "الحالة",
+      "completed": "مكتمل",
+      "pending": "قيد المعالجة",
+      "failed": "فشل",
+      "transactionAmount": "المبلغ",
+      "transactionFee": "الرسوم"
+    },
+    "transactionDetails": {
+      "title": "تفاصيل المعاملة",
+      "topupViaApplePay": "إيداع عبر آبل باي",
+      "investment": "استثمار"
+    },
+    "transactionsScreen": {
+      "title": "المعاملات"
+    },
+    "pagination": {
+      "previous": "السابق",
+      "next": "التالي",
+      "page": "صفحة",
+      "of": "من",
+      "showing": "عرض",
+      "to": "إلى",
+      "results": "نتيجة",
+      "noTransactions": "لا توجد معاملات"
+    },
+    "topupScreen": {
+      "walletBalance": "رصيد المحفظة",
+      "title": "إضافة الأموال",
+      "description": "إيداع المال إلى المحفظة",
+      "amount": "المبلغ",
+      "add": "إضافة"
+    },
+    "investmentScreen": {
+      "numberOfUnits": "عدد الوحدات",
+      "units": "وحدات",
+      "walletBalance": "رصيد المحفظة:",
+      "unitPrice": "سعر الوحدة:",
+      "expectedReturn": "العائد المتوقع:",
+      "investAmount": "مبلغ الاستثمار:",
+      "fees": "الرسوم:",
+      "expectedProfit": "صافي الأرباح:",
+      "remainingBalance": "الرصيد المتبقي:",
+      "invest": "استثمار",
+      "totalInvestment": "المبلغ الإجمالي:",
+      "investmentAmountIsBiggerThanWalletBalance": "مبلغ الاستثمار أكبر من رصيد المحفظة!",
+      "doYouWantToTopupYourWallet": "هل تريد إضافة الأموال إلى المحفظة؟",
+      "topup": "إضافة",
+      "unitsRemaining": "عدد الوحدات المتبقية غير كافي!",
+      "unitsRemainingDescription": "يتبقى للمشروع {{unitsRemaining}} وحدة.",
+      "next": "التالي"
+    }
+  },
+  "portfolio": {
+    "portfolio": "المحفظة",
+    "title": "المحفظة",
+    "ofPortfolio": "من المحفظة",
+    "latest": "الأحدث",
+    "oldest": "الأقدم",
+    "description": "المحفظة هي واجهتك للاستثمار. هنا يمكنك إدارة الأموال، عرض المعاملات، وإجراء الدفعات الآمنة.",
+    "totalInvested": "إجمالي الاستثمار",
+    "totalUnits": "عدد الوحدات",
+    "totalOpportunities": "الفرص المستثمرة",
+    "currentBalance": "الرصيد الحالي",
+    "totalExpectedReturn": "العائد المتوقع",
+    "totalDuration": "المدة",
+    "totalAmount": "المبلغ الإجمالي",
+    "totalProfit": "صافي الأرباح",
+    "totalLoss": "صافي الخسائر",
+    "totalReturn": "العائد الإجمالي",
+    "totalReturnPercentage": "العائد الإجمالي بالنسبة المئوية",
+    "totalValue": "القيمة الإجمالية",
+    "projectTarget": "الهدف",
+    "aboutTheProject": "عن الفرصة",
+    "moreAboutThisProject": "معلومات أكثر حول الفرصة",
+    "unitsOwned": "الوحدات الممتلكة",
+    "investedAmount": "مبلغ الاستثمار",
+    "latestInvestment": "آخر استثمار",
+    "weighting": "الوزن"
+  },
+  "settings": {
+    "me": "حسابي",
+    "settings": "الإعدادات",
+    "helpCenter": "مركز المساعدة",
+    "quickAccess": "الدخول السريع",
+    "pin": "تفعيل الرقم السري",
+    "notifications": "الإشعارات",
+    "newsletter": "النشرة البريدية",
+    "userInfo": {
+      "investor": "مستثمر",
+      "individualInvestor": "مستثمر فرد",
+      "memberSince": "منضم منذ",
+      "joined": "منضم منذ",
+      "phone": "رقم الهاتف",
+      "email": "البريد الإلكتروني",
+      "idNumber": "رقم الهوية",
+      "birthDate": "تاريخ الميلاد",
+      "address": "العنوان",
+      "nationality": "الجنسية"
+    },
+    "upgradeToQualifiedInvestorBottomSheet": {
+      "title": "ترقية لمستثمر مؤهل",
+      "description": "قم بالترقية لمستثمر مؤهل للحصول على المزيد من الميزات والفوائد.",
+      "investWithMoreThan200000SAR": "استثمر بأكثر من 200,000 ر.س",
+      "investWithMoreThan200000SARDescription": "يمكنك استثمار بأكثر من 200,000 ر.س بدون قيود في أكبر الفرص الاستثمارية.",
+      "quickAndSmoothInvestmentProcess": "عملية استثمار سريعة وسهلة",
+      "quickAndSmoothInvestmentProcessDescription": "عملية مؤتمتة لترقية الحساب في أسرع وقت",
+      "upgrade": "ترقية"
+    },
+    "personalInfo": "المعلومات الشخصية",
+    "myBankAccount": "حسابي البنكي",
+    "faq": "الأسئلة الشائعة",
+    "shariaAdvisor": "المستشار الشرعي",
+    "cooperateWithUs": "تعاون معنا",
+    "version": "الإصدار",
+    "upgrade": "ترقية",
+    "contactUs": "تواصل معنا",
+    "usingPolicy": "سياسة الاستخدام",
+    "upgradeToQualifiedInvestor": "ترقية لمستثمر مؤهل",
+    "upgradeToQualifiedInvestorDescription": "ترقية للاستثمار بدون قيود",
+    "termsAndConditions": "الشروط والأحكام",
+    "termsAndConditionsDescription": "الاطلاع على شروط وأحكام استخدام تطبيق الاستثمار",
+    "privacyPolicy": "سياسة الخصوصية",
+    "privacyPolicyDescription": "معرفة المزيد حول كيفية قيامنا بمعالجة بياناتك المالية",
+    "moreAboutInvestApp": "المزيد عن تطبيق الاستثمار",
+    "moreAboutInvestAppDescription": "تعرف على تطبيق الاستثمار والقائمين عليه",
+    "logout": "تسجيل الخروج",
+    "deleteAccount": "حذف الحساب",
+    "myProfileData": "المعلومات الشخصية"
+  }
+}

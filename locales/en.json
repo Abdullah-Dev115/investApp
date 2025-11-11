@@ -1,0 +1,412 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "login": "Login",
+    "register": "Register",
+    "username": "Username",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "ok": "OK",
+    "confirm": "Confirm",
+    "upgrade": "Upgrade"
+  },
+  "dialogs": {
+    "successfullInvestment": {
+      "title": "Successfully Invested!",
+      "description": "You have successfully invested."
+    },
+    "failedInvestment": {
+      "title": "Failed to Invest!",
+      "description": "Failed to invest. Please try again."
+    },
+    "confirmInvestment": {
+      "title": "Confirm Investment",
+      "description": "Are you sure you want to invest in this fund?"
+    }
+  },
+  "alerts": {
+    "copyToClipboard": {
+      "title": "Copied to clipboard successfully"
+    }
+  },
+  "banners": {
+    "upgradeToQualifiedInvestor": {
+      "title": "Be a qualified investor",
+      "description": "As a qualified investor, you can invest in one opportunity with more than 200,000 SAR."
+    },
+    "investAppFund": {
+      "title": "InvestApp Fund for pure shares, Shariah compliant",
+      "description": "InvestApp Fund for pure shares, Shariah compliant",
+      "startInvesting": "Start Investing"
+    },
+    "dhebaan": {
+      "description": "AI Agent that tracks market, analyze, guide your investment",
+      "talkToDhebaan": "Talk to Dhebaan"
+    }
+  },
+  "mockData": {
+    "24Months": "24 Months",
+    "openFund": "Open Fund",
+    "closedFund": "Closed Fund",
+    "alarabiShariaaFund": "InvestApp Shariaa Fund",
+    "alarabiShariaaClosedFundForPureStocks": "InvestApp Shariaa Closed Fund For Pure Stocks",
+    "fundDetails": {
+      "type": "Fund Type",
+      "description": "A closed real estate investment fund compliant with Shariah standards.",
+      "name": "Fund Name",
+      "target": "Fund Target",
+      "targetDescription": "The main goal is to acquire a raw land plot in the east of Riyadh on the Khurais Road for the purpose of developing the infrastructure of the land and its facilities. Dividing and selling it as developed land (residential and commercial).",
+      "size": "Fund Size",
+      "sizeDescription": "965 million Saudi riyals.",
+      "duration": "Fund Duration",
+      "durationDescription": "(Years) 2.+1",
+      "location": "Fund Location",
+      "locationDescription": "Riyadh, Saudi Arabia.",
+      "developer": "Developer",
+      "developerDescription": "InvestApp for Investment.",
+      "platformFees": "Platform Fees",
+      "platformFeesDescription": "2.00%",
+      "termsAndConditions": "Terms and Conditions"
+    },
+    "myProfileData": {
+      "address": "Riyadh, King Abdullah Road",
+      "nationality": "Saudi Arabia",
+      "title": "My Profile Data",
+      "idNumber": "ID Number",
+      "phone": "Phone Number",
+      "email": "Email"
+    }
+  },
+  "onboarding": {
+    "stage1": {
+      "title": "Start Now!",
+      "description": "Explore the available options and start building your investment future."
+    },
+    "stage2": {
+      "title": "A unified destination",
+      "description": "Track all your investments instantly, in one place, and control your portfolio with ease and professionalism."
+    },
+    "stage3": {
+      "title": "Regulated by CMA, and complaint with ISlamic Shariah",
+      "description": "We are committed to providing Sharia-compliant products that are periodically reviewed by an independent Shariah committee."
+    },
+    "startNow": "Start Now!",
+    "iamNewtoInvestApp": "I'm new to InvestApp",
+    "alreadyHaveAccount": "Already have an account?"
+  },
+  "auth": {
+    "username": "Username",
+    "login": "Login",
+    "loginDescription": "Enter your credentials to access your account.",
+    "register": "Register",
+    "registerDescription": "Create an account to get started.",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signInDescription": "Enter your credentials to access your account.",
+    "forgotPassword": "Forgot Password?",
+    "or": "Or",
+    "registerAsCompany": "Register as a company",
+    "loginAsGuest": "Enter as a guest",
+    "createAccount": "Create Account",
+    "alreadyHaveAccount": "Already have an account?",
+    "dontHaveAccount": "Don't have an account?",
+    "emailPlaceholder": "Enter your email",
+    "usernamePlaceholder": "Enter your username",
+    "passwordPlaceholder": "Enter your password",
+    "firstNamePlaceholder": "Enter your first name",
+    "lastNamePlaceholder": "Enter your last name",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "next": "Next",
+    "previous": "Previous",
+    "version": "Version: 1.0.0",
+    "termsOfService": "Terms of Service",
+    "privacyPolicy": "Privacy Policy",
+    "licenseNumber": "License Number",
+    "forCompanies": "For Companies",
+    "forIndividuals": "For Individuals",
+    "iAgreeTo": "I agree to",
+    "termsAndConditions": "Terms and Conditions",
+    "and": "and",
+    "validation": {
+      "emailRequired": "Email is required",
+      "usernameRequired": "Username is required",
+      "passwordRequired": "Password is required",
+      "firstNameRequired": "First name is required",
+      "lastNameRequired": "Last name is required",
+      "email": "Please enter a valid email address",
+      "username": "Username must be at least 3 characters",
+      "password": "Password must be at least 8 characters",
+      "firstName": "First name is required",
+      "lastName": "Last name is required"
+    }
+  },
+  "navigation": {
+    "investment": "Investment",
+    "wallet": "Wallet",
+    "reports": "Reports",
+    "profile": "Profile",
+    "settings": "Settings",
+    "investments": "Investments"
+  },
+  "investment": {
+    "card": {
+      "title": "Investment Opportunities",
+      "description": "Investment description",
+      "welcome": "Welcome, {{name}}",
+      "fundName": "InvestApp Fund Exclusive",
+      "city": "Riyadh",
+      "country": "Country",
+      "price": "Price",
+      "status": "Status",
+      "action": "Action",
+      "cardInfo": {
+        "fundPeriod": "Fund Period",
+        "months": "Months",
+        "unitPrice": "Unit Price",
+        "unitCount": "Unit Count",
+        "unitsRemaining": "Units Remaining",
+        "unit": "Unit",
+        "expectedReturn": "Expected Return",
+        "minimumToInvest": "Minimum to Invest",
+        "fundDetails": "Fund Details",
+        "distributionPolicy": "Distribution Policy",
+        "type": "Fund Type",
+        "open": "Open Fund",
+        "closed": "Closed Fund",
+        "riyal": "SAR",
+        "completed": "Completed",
+        "successfullyClosed": "Successfully Closed"
+      },
+      "cardBadges": {
+        "completed": "Completed",
+        "successfullyClosed": "Successfully Closed",
+        "available": "Available to Invest",
+        "active": "Active",
+        "closed": "Closed"
+      },
+      "refresh": "Refresh"
+    },
+    "fundDetails": {
+      "obtainedAmount": "Obtained Amount",
+      "completed": "Successfully Closed",
+      "invest": "Invest!",
+      "tabs": {
+        "details": "Details",
+        "about": "About",
+        "attachments": "Attachments",
+        "members": "Members"
+      },
+      "calculator": {
+        "title": "Investment Calculator",
+        "description": "The expected return on investing in the fund",
+        "amount": "Investment Amount",
+        "expectedReturn": "Expected Return",
+        "duration": "Duration",
+        "totalAmount": "Total Amount",
+        "units": "Units",
+        "investedAmount": "Invested Amount",
+        "netProfit": "Net Profit",
+        "maximumUnitsExceeded": "Maximum Units Exceeded",
+        "maximumUnitsExceededDescription": "Maximum available units: {{units}}"
+      },
+      "details": {
+        "openOnMaps": "Open on Maps"
+      },
+      "attachments": {
+        "show": "Show"
+      },
+      "members": {
+        "independentMember": "Independent Member"
+      },
+      "notAuthenticated": {
+        "title": "To see more details, please login"
+      }
+    }
+  },
+  "userWallet": {
+    "title": "Wallet",
+    "description": "Your wallet is your gateway to investing. Here, you can manage your funds, view your transactions, and make secure payments.",
+    "balance": "ًWallet Balance",
+    "transactions": "Transactions",
+    "topUp": "Top-Up",
+    "cashOut": "Cash Out",
+    "transfer": "Transfer",
+    "mainWallet": "Main Wallet",
+    "myAccount": "My Account",
+    "latestTransactions": "Latest Transactions",
+    "thisMonth": "This Month",
+    "viewAll": "View All",
+    "investments": "Investments",
+    "bankAccount": {
+      "title": "Bank Account",
+      "bankName": "Arab National Bank",
+      "partnerBank": "Partner Bank",
+      "accountName": "Account Name",
+      "ibanNumber": "IBAN Number",
+      "accountNumber": "Account Number",
+      "swiftCode": "Swift Code"
+    },
+    "tabs": {
+      "all": "All",
+      "investments": "Investments",
+      "topUp": "Top-Up",
+      "withdrawals": "Withdrawals"
+    },
+    "topup": {
+      "title": "Top-Up Via",
+      "bankTransfer": "Bank Transfer",
+      "bankTransferDescription": "Topup with your bank account",
+      "withCard": "With Card",
+      "withCardDescription": "Fast Topup with your card",
+      "applePay": "Apple Pay",
+      "applePayDescription": "Safe, fast and easy",
+      "bestChoice": "Best Choice",
+      "bestChoiceDescription": "Best Choice"
+    },
+    "transactionItem": {
+      "TopUp": "Top-Up",
+      "Investment": "Investment",
+      "CashOut": "Cash Out",
+      "transactionId": "Transaction ID",
+      "transactionDescription": "Description",
+      "transactionDetail": "New Investment with amount of {{amount}} , {{units}} units, {{expectedReturn}}% expected return",
+      "transactionDate": "Date",
+      "totalAmount": "Total Amount",
+      "transactionStatus": "Status",
+      "completed": "Completed",
+      "pending": "Pending",
+      "failed": "Failed",
+      "transactionAmount": "Amount",
+      "transactionFee": "Fee"
+    },
+    "transactionDetails": {
+      "title": "Transaction Details",
+      "topupViaApplePay": "Topup Via ApplePay",
+      "investment": "Investment"
+    },
+    "transactionsScreen": {
+      "title": "Transactions"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "page": "Page",
+      "of": "of",
+      "showing": "Showing",
+      "to": "to",
+      "results": "results",
+      "noTransactions": "No transactions found"
+    },
+    "topupScreen": {
+      "walletBalance": "Wallet Balance",
+      "title": "Add Money",
+      "description": "Add money to your wallet",
+      "amount": "Amount",
+      "add": "Add"
+    },
+    "investmentScreen": {
+      "numberOfUnits": "Number of Units",
+      "units": "Units",
+      "walletBalance": "Wallet Balance:",
+      "unitPrice": "Unit Price:",
+      "expectedReturn": "Expected Return:",
+      "investAmount": "Invest Amount:",
+      "fees": "Fees:",
+      "expectedProfit": "Net Profit:",
+      "remainingBalance": "Remaining Balance:",
+      "invest": "Invest",
+      "totalInvestment": "Total Investment:",
+      "investmentAmountIsBiggerThanWalletBalance": "Investment amount is bigger than wallet balance!",
+      "doYouWantToTopupYourWallet": "Do you want to Topup your Wallet?",
+      "topup": "Topup",
+      "unitsRemaining": "Units remaining is not enough!",
+      "unitsRemainingDescription": "The project has only {{unitsRemaining}} units remaining.",
+      "next": "Next"
+    }
+  },
+  "portfolio": {
+    "portfolio": "Portfolio",
+    "title": "Portfolio",
+    "latest": "Latest",
+    "oldest": "Oldest",
+    "ofPortfolio": "of Portfolio",
+    "description": "Your portfolio is your investment journey. Here, you can manage your investments, view your transactions, and make secure payments.",
+    "totalInvested": "Total Invested",
+    "totalUnits": "Total Units",
+    "totalOpportunities": "Total Opportunities",
+    "currentBalance": "Current Balance",
+    "totalExpectedReturn": "Total Expected Return",
+    "totalDuration": "Total Duration",
+    "totalAmount": "Total Amount",
+    "totalProfit": "Total Profit:",
+    "totalLoss": "Total Loss:",
+    "totalReturn": "Total Return:",
+    "totalValue": "Total Value",
+    "projectTarget": "Project Target",
+    "totalReturnPercentage": "Total Return Percentage:",
+    "aboutTheProject": "About the Project",
+    "moreAboutThisProject": "More Info About this Project",
+    "unitsOwned": "Units Owned",
+    "investedAmount": "Invested Amount",
+    "latestInvestment": "Latest Investment",
+    "weighting": "Weighting"
+  },
+  "settings": {
+    "me": "Me",
+    "settings": "Settings",
+    "helpCenter": "Help Center",
+    "quickAccess": "Quick Access",
+    "pin": "Enable PIN",
+    "notifications": "Notifications",
+    "newsletter": "Newsletter",
+    "userInfo": {
+      "investor": "Investor",
+      "email": "Email",
+      "individualInvestor": "Individual Investor",
+      "joined": "Joined",
+      "memberSince": "Member Since",
+      "phone": "Phone Number",
+      "idNumber": "ID Number",
+      "birthDate": "Birth Date",
+      "address": "Address",
+      "nationality": "Nationality"
+    },
+    "upgradeToQualifiedInvestorBottomSheet": {
+      "title": "Upgrade to Qualified Investor",
+      "description": "Upgrade to a qualified investor to access more features and benefits.",
+      "investWithMoreThan200000SAR": "Invest with more than 200,000 SAR",
+      "investWithMoreThan200000SARDescription": "You can invest with more than 200,000 SAR with no limits in the biggest investment opportunities.",
+      "quickAndSmoothInvestmentProcess": "Quick and Smooth Investment Process",
+      "quickAndSmoothInvestmentProcessDescription": "A automated process helps to upgrade your account in the shortest period",
+      "upgrade": "Upgrade"
+    },
+    "personalInfo": "Personal Info",
+    "myBankAccount": "My Bank Account",
+    "faq": "FAQ",
+    "shariaAdvisor": "Sharia Advisor",
+    "cooperateWithUs": "Cooperate with us",
+    "version": "Version",
+    "upgrade": "Upgrade",
+    "contactUs": "Contact Us",
+    "usingPolicy": "Using Policy",
+    "upgradeToQualifiedInvestor": "Upgrade to Qualified Investor",
+    "upgradeToQualifiedInvestorDescription": "Upgrade to invest without limits",
+    "termsAndConditions": "Terms & Conditions",
+    "termsAndConditionsDescription": "View the terms and conditions of use of InvestApp",
+    "privacyPolicy": "Privacy Policy",
+    "privacyPolicyDescription": "Learn more about how we process your financial data",
+    "moreAboutInvestApp": "More About InvestApp",
+    "moreAboutInvestAppDescription": "Learn about InvestApp and the founders",
+    "logout": "Logout",
+    "deleteAccount": "Delete Account",
+    "myProfileData": "My Profile Data"
+  }
+}
